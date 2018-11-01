@@ -13,7 +13,7 @@ The platform needs to manage sports event belonging to many categories, such as 
 Each user, both basic and premium, can evaluate the performance of each player who participated in the same event. Evaluation includes **date of input**, a **score** and a possible **comment**.
 ## Fora
 ## [MatchCandidatures]()
-This table wasn't specified in the initial specifications, we added it anyway to keep track of the candidatures to all the sports events. Each candidature **refers to a single sports event**, it has a **date** field and **state** field to inform the team or single player wether the candidature have been confirmed or not.
+This table keeps track of the candidatures to all the sports events. Each candidature **refers to a single sports event**, it has a **date** field and **state** field to inform the team or single player wether the candidature have been confirmed or not.
 ## Matches
 ## Outcomes
 This table keep track of the outcome for each **closed** **[Match](##matches)**. Each outcome has the following fields:
