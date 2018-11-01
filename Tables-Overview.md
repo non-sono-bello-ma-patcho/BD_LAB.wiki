@@ -1,4 +1,3 @@
-# Tables Overview
 ## Buildings
 The platform will keep track of:
 - building's **name**;
@@ -27,13 +26,24 @@ This table keep track of the outcome for each **closed** **[Match](##matches)**.
 - for events regarding **tennis** events:
     - number of sets won by each player;
     - duration of the match;
-## Photos
 ## Posts
 ## RefereeCandidatures
 As for [MatchCandidatures](#matchcandidatures), this table keeps track of the candidatures of users whom applied to referee a given event.
 ## StudyCourses
-## TeamCandidatures
 ## Teams
+In the case of team tournaments, the platform allow premium users to create teams. A premium user can register a team specifying:
+- the team's **name**;
+- the team's **colors**;
+- the **minimum** and **maximum** number of participants;
+- a **description**;
+- possible **notes**;
+- a **state** field to specify if the team is in it definitive composition or it allows further [candidatures](##teamcandidatures);
+## TeamCandidatures
+This table keeps track of all the candidatures for all teams registered on the platform, a user can apply for a team providing:
+- **team**'s **name**;
+- **applicant**'s name;
+- the **role** the player wants to play;
+The premium user who created the team decide wether or not to **confirm** the candidature. 
 ## Tournaments
 The platform allow premium users to organize tournaments for each category. Each tournament is provided with:
 - a **name**;
