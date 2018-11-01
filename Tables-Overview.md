@@ -12,24 +12,36 @@ The platform needs to manage sports event belonging to many categories, such as 
 ## Evaluations
 Each user, both basic and premium, can evaluate the performance of each player who participated in the same event. Evaluation includes **date of input**, a **score** and a possible **comment**.
 ## Fora
-## [MatchCandidatures]()
-This table keeps track of the candidatures to all the sports events. Each candidature **refers to a single sports event**, it has a **date** field and **state** field to inform the team or single player wether the candidature have been confirmed or not.
+The platform allows users, both premium and basic, to upload **posts** on thematic [fora](https://en.wikipedia.org/wiki/Forum). Each forum refers to:
+- one of the **categories** managed by the platform;
+- a **study course**;
+### Posts
+Each post is uploaded on a **forum** by a **user** and includes:
+- a **date** of input;
+- a **text**;
+- a possible photo;
 ## Matches
-## Outcomes
-This table keep track of the outcome for each **closed** **[Match](##matches)**. Each outcome has the following fields:
+This table memorize:
+- an univocal **identifier**;
+- the **date** of execution;
+- a **state** field that inform teams and players if the event is closed or it allows further [candidatures](##matchcandidatures);
+- the **category** of the event;
+- the identifier of the **building** where the event will take place;
+### [MatchCandidatures]()
+This table keeps track of the candidatures to all the sports events. Each candidature **refers to a single sports event**, it has a **date** field and **state** field to inform the team or single player wether the candidature have been confirmed or not.
+### RefereeCandidatures
+As for MatchCandidatures, this table keeps track of the candidatures of users whom applied to referee a given event.
+### Outcomes
+This table keep track of the outcome for each **closed** **match**. Each outcome has the following fields:
 - date of input;
 -  for events regarding **soccer**, **volley** and **basket** events:
-    - names of the competing teams;
+    - **names** of the competing teams;
     - teams compositions;
-    - point scored for each team;
+    - **point scored** for each team;
     - list of player and point scored by them;
 - for events regarding **tennis** events:
     - number of sets won by each player;
     - duration of the match;
-## Posts
-## RefereeCandidatures
-As for [MatchCandidatures](#matchcandidatures), this table keeps track of the candidatures of users whom applied to referee a given event.
-## StudyCourses
 ## Teams
 In the case of team tournaments, the platform allow premium users to create teams. A premium user can register a team specifying:
 - the team's **name**;
@@ -38,7 +50,7 @@ In the case of team tournaments, the platform allow premium users to create team
 - a **description**;
 - possible **notes**;
 - a **state** field to specify if the team is in it definitive composition or it allows further [candidatures](##teamcandidatures);
-## TeamCandidatures
+### TeamCandidatures
 This table keeps track of all the candidatures for all teams registered on the platform, a user can apply for a team providing:
 - **team**'s **name**;
 - **applicant**'s name;
@@ -64,3 +76,4 @@ For each user the database will store:
 - user's **registration** **number**;
 - the name of the **study** **course** the user is currently attending;
 - user **privilege**: *basic* or *premium*, basic users cannot plan sports events;
+## StudyCourses
