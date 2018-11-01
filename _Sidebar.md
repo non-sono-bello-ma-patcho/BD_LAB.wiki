@@ -8,7 +8,6 @@ Table of content
   - [MatchCandidatures](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Tables-Overview#matchcandidatures)
   - [Matches](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Tables-Overview#matches)
   - [Outcomes](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Tables-Overview#outcomes)
-  - [Photos](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Tables-Overview#photos)
   - [Posts](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Tables-Overview#posts)
   - [RefereeCandidatures](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Tables-Overview#refereecandidatures)
   - [StudyCourses](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Tables-Overview#studycourses)
