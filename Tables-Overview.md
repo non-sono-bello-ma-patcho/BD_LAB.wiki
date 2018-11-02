@@ -1,5 +1,5 @@
 In this page are shown the main feature of each table that composes the database, you can have further information by clicking on table's name. 
-## Buildings
+## [Buildings](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Buildings)
 The platform will keep track of:
 - building's **name**;
 - building's **address**;
