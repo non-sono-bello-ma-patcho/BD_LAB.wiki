@@ -1,3 +1,4 @@
+In this page are shown the main feature of each table that composes the database, you can have further information by clicking on table's name. 
 ## Buildings
 The platform will keep track of:
 - building's **name**;
