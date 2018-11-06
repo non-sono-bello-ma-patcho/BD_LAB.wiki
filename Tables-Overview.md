@@ -21,7 +21,7 @@ Each post is uploaded on a **forum** by a **user** and includes:
 - a **date** of input;
 - a **text**;
 - a possible photo;
-## Matches
+## [Matches](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Matches)
 This table memorize:
 - an univocal **identifier**;
 - the **date** of execution;
