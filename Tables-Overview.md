@@ -5,7 +5,7 @@ The platform will keep track of:
 - building's **address**;
 - an **email** address;
 - building's **coordinates**(latitude, longitude);
-## [Categories]()
+## [Categories](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Categories)
 The platform needs to manage sports event belonging to many categories, such as **soccer**, **tennis**, **volley** and **basket**. For each category will be stored  the following information:
 - **regulation** (text field);
 - number of players allowed (numeric);
