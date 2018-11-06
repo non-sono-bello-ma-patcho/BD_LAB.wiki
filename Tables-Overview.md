@@ -25,7 +25,7 @@ Each post is uploaded on a **forum** by a **user** and includes:
 This table memorize:
 - an univocal **identifier**;
 - the **date** of execution;
-- a **state** field that inform teams and players if the event is closed or it allows further [candidatures](##matchcandidatures);
+- a **state** field that inform teams and players if the event is closed or it allows further [candidatures](#matchcandidatures);
 - the **category** of the event;
 - the identifier of the **building** where the event will take place;
 ### [MatchCandidatures]()
@@ -50,7 +50,7 @@ In the case of team tournaments, the platform allow premium users to create team
 - the **minimum** and **maximum** number of participants;
 - a **description**;
 - possible **notes**;
-- a **state** field to specify if the team is in it definitive composition or it allows further [candidatures](##teamcandidatures);
+- a **state** field to specify if the team is in it definitive composition or it allows further [candidatures](#teamcandidatures);
 ### TeamCandidatures
 This table keeps track of all the candidatures for all teams registered on the platform, a user can apply for a team providing:
 - **team**'s **name**;
@@ -64,7 +64,7 @@ The platform allow premium users to organize tournaments for each category. Each
 - a list of possible **sponsors**;
 - a list of **prizes**;
 - a list of possible **restrictions**;
-## Users
+## [Users](https://github.com/non-sono-bello-ma-patcho/BD_LAB/wiki/Users)
 For each user the database will store:
 - an univocal **username**;
 - a **password**;
